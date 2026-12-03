@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Adote-me</title>
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="root">
+        <div id="root-content" class="inter-normal">
+            <header class="container">
+                <div>
+                    <h1 id="main-title" class="inter">Adote um pet!</h1>
+                    <div class="sep"></div>
+                    <p>Aqui você pode encontrar o pet perfeito para você, busque em nosso catálogo por animais resgatados, cuidados e prontos para um novo lar!</p>
+                </div>
+            </header>
+
+            <div class="container" id="catalog">
+                <h2>Catálogo</h2>
+                <br>
+                <div id="cutoff"></div>
+                <div class="container overflow">
+                    <div id="catalog-content">
+                    </div>
+                </div>
+            </div>
+
+            <div class="container" id="contato-container">
+                <h2>Entre em contato!</h2>
+                <br>
+                <button class="contact-btn inter-bold">Clique aqui para marcar uma consulta</button>
+            </div>
+        </div>
+
+        <img src="src/cat-bg-cutoff.png" id="bg-image-cutoff">
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
